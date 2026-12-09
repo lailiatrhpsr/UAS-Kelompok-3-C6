@@ -1,0 +1,2 @@
+filters,kernel_size,learning_rate,batch_size,epochs,validation_loss
+32,5,0.001,32,30,0.07733619958162308
