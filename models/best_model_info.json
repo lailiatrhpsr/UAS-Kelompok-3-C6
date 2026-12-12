@@ -1,0 +1,9 @@
+{
+  "skenario": "Skenario_4_SMOTEENN",
+  "model_filename": "model_Skenario_4_SMOTEENN.keras",
+  "kriteria": "auc",
+  "auc": 0.9630830593106808,
+  "akurasi": 0.9335,
+  "recall": 0.8529411764705882,
+  "presisi": 0.3204419889502762
+}
